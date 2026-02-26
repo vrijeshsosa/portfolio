@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Vrijesh Sosa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="./assets/battle.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- ════════════════ NAV ════════════════ -->
+  <nav id="nav">
+    <a href="#hero" class="nav-logo">
+      <div class="nav-emblem"></div>
+      <span class="nav-logo-text">Vrijesh <span>Sosa</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-hire">Hire Me</a>
+  </nav>
+
+  <!-- ════════════════ HERO ════════════════ -->
+  <section id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+
+    <!-- Wings of Freedom SVG (background) -->
+    <svg class="hero-wings" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+      <path d="M250 150 C180 80, 80 60, 20 100 C60 110, 100 130, 140 160 C100 140, 50 150, 10 180 C60 175, 110 185, 150 200 C110 190, 70 210, 30 240 C80 230, 130 235, 170 255 C140 248, 120 265, 100 280 C130 268, 160 270, 180 285 L250 150Z" fill="white" opacity="0.6"/>
+      <path d="M250 150 C320 80, 420 60, 480 100 C440 110, 400 130, 360 160 C400 140, 450 150, 490 180 C440 175, 390 185, 350 200 C390 190, 430 210, 470 240 C420 230, 370 235, 330 255 C360 248, 380 265, 400 280 C370 268, 340 270, 320 285 L250 150Z" fill="white" opacity="0.6"/>
+    </svg>
+
+    <!-- LEFT: Text content -->
+    <div class="hero-content">
+      <p class="hero-tag">Survey Corps — 104th Cadet Corps</p>
+      <h1 class="hero-name">Vrijesh<br><span>Sosa</span></h1>
+      <p class="hero-role">Full Stack Developer</p>
+      <div class="hero-quote">
+        "If you win, you live. If you lose, you die.<br>
+        If you don't fight, you can't win."
+        <small>— The coder's mindset, inspired by Eren Yeager</small>
+      </div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-red">View My Work</a>
+        <a href="#contact" class="btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+
+    <!-- RIGHT: Image placeholder -->
+    <div class="hero-image-wrap">
+      <div class="hero-img-frame">
+        <div class="hero-img-box" id="heroImgBox">
+          <!-- Corner frames -->
+          <div class="img-corner tl"></div>
+          <div class="img-corner tr"></div>
+          <div class="img-corner bl"></div>
+          <div class="img-corner br"></div>
+
+          <!-- Real image (replace src with your photo path) -->
+          <img src="./assets/image.png" alt="Vrijesh Sosa" id="heroImg" width="500"/>
+
+        </div>
+
+        <!-- Badge strip below image -->
+        <div class="hero-img-badge">
+          <div class="img-badge-item">
+            <p><span class="status-dot"></span>Active</p>
+            <span>Status</span>
+          </div>
+          <div class="img-badge-item">
+            <p>India 🇮🇳</p>
+            <span>Location</span>
+          </div>
+          <div class="img-badge-item">
+            <p>2+ Yrs</p>
+            <span>Experience</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ════════════════ ABOUT ════════════════ -->
+  <section id="about">
+    <div class="about-grid">
+      <!-- Avatar card -->
+      <div class="about-avatar-wrap reveal">
+        <div class="avatar-card">
+          <div class="avatar-top">
+            <div class="frame-corner tl"></div>
+            <div class="frame-corner tr"></div>
+            <div class="frame-corner bl"></div>
+            <div class="frame-corner br"></div>
+            <!-- SVG Soldier figure -->
+            <svg class="avatar-figure" viewBox="0 0 130 220" xmlns="http://www.w3.org/2000/svg">
+              <!-- Head -->
+              <ellipse cx="65" cy="30" rx="22" ry="26" fill="#c0392b" opacity=".8"/>
+              <!-- Scarf -->
+              <ellipse cx="65" cy="56" rx="18" ry="8" fill="#8b0000" opacity=".9"/>
+              <!-- Body (Survey Corps jacket — teal) -->
+              <rect x="42" y="60" width="46" height="70" rx="5" fill="#1a6060" opacity=".85"/>
+              <!-- Wings of freedom on chest -->
+              <text x="50" y="100" font-size="18" fill="white" opacity=".6">⚔</text>
+              <!-- Belt -->
+              <rect x="42" y="125" width="46" height="8" rx="2" fill="#4a3820" opacity=".9"/>
+              <!-- ODM gear canisters (sides) -->
+              <rect x="28" y="70" width="16" height="44" rx="3" fill="#2a1a0a" opacity=".8"/>
+              <rect x="86" y="70" width="16" height="44" rx="3" fill="#2a1a0a" opacity=".8"/>
+              <!-- Legs -->
+              <rect x="46" y="132" width="18" height="80" rx="3" fill="#1a1a2a" opacity=".85"/>
+              <rect x="66" y="132" width="18" height="80" rx="3" fill="#1a1a2a" opacity=".85"/>
+              <!-- Boots -->
+              <rect x="43" y="200" width="24" height="18" rx="2" fill="#0a0a0a" opacity=".9"/>
+              <rect x="63" y="200" width="24" height="18" rx="2" fill="#0a0a0a" opacity=".9"/>
+              <!-- Arms -->
+              <rect x="20" y="62" width="24" height="56" rx="5" fill="#1a6060" opacity=".85"/>
+              <rect x="86" y="62" width="24" height="56" rx="5" fill="#1a6060" opacity=".85"/>
+              <!-- Blades -->
+              <polygon points="8,98 20,92 18,118 6,114" fill="#8899aa" opacity=".8"/>
+              <polygon points="122,98 110,92 112,118 124,114" fill="#8899aa" opacity=".8"/>
+            </svg>
+          </div>
+          <div class="avatar-bottom">
+            <h3 class="avatar-name">Vrijesh Sosa</h3>
+            <p class="avatar-role">Full Stack Developer</p>
+            <div class="avatar-meta">
+              <div class="meta-row">
+                <span class="meta-key">Status</span>
+                <span class="meta-val green">● Active</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-key">Regiment</span>
+                <span class="meta-val">Survey Corps</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-key">Specialty</span>
+                <span class="meta-val">Full Stack Dev</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-key">Rank</span>
+                <span class="meta-val gold">⚔ Elite Soldier</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="about-text reveal reveal-delay-2">
+  <p class="sec-label">My Story</p>
+  <h2 class="sec-title">Forged Beyond<br>the <em>Walls</em></h2>
+  <div class="sec-divider"></div>
+
+  <p>
+    Every great soldier in the Survey Corps carries a reason to fight. 
+    Mine is the determination to learn, grow, and build meaningful digital experiences. 
+    As an aspiring Full Stack Developer, I’m stepping beyond the walls of comfort 
+    to explore modern web technologies and real-world development practices.
+  </p>
+
+  <p>
+    I’m currently learning how to design responsive user interfaces with React 
+    and build backend systems using Node.js and databases. With every project, 
+    I sharpen my skills in problem-solving, clean code, and structured development — 
+    one challenge at a time.
+  </p>
+
+  <p>
+    When I'm not coding, you’ll find me watching 
+    <strong>Attack on Titan</strong>, exploring new technologies, 
+    or training myself to become stronger than yesterday.
+  </p>
+
+  <div class="about-stats">
+    <div class="about-stat">
+      <span class="stat-n">0-1</span>
+      <span class="stat-l">Year Learning</span>
+    </div>
+    <div class="about-stat">
+      <span class="stat-n">5+</span>
+      <span class="stat-l">Projects Built</span>
+    </div>
+    <div class="about-stat">
+      <span class="stat-n">8+</span>
+      <span class="stat-l">Technologies Exploring</span>
+    </div>
+  </div>
+</div>
+  </section>
+
+  <!-- ════════════════ SKILLS ════════════════ -->
+  <section id="skills">
+    <div class="skills-inner">
+      <div class="reveal">
+        <p class="sec-label">Arsenal</p>
+        <h2 class="sec-title">Combat <em>Skills</em></h2>
+        <div class="sec-divider"></div>
+      </div>
+
+      <div class="skills-grid reveal reveal-delay-1">
+        <!-- Frontend -->
+        <div class="skill-category">
+          <h3 class="skill-cat-title">⚔ Frontend</h3>
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">HTML / CSS</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Tailwind CSS</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90"></div></div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category">
+          <h3 class="skill-cat-title">🛡 Backend</h3>
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="sill-name">Node.js</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Express.js</span>
+              <span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Python</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="75"></div></div>
+          </div>
+          <!-- <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">REST API Design</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="88"></div></div>
+          </div> -->
+        </div>
+
+        <!-- Database -->
+        <div class="skill-category">
+          <h3 class="skill-cat-title">🗄 Database</h3>
+          <!-- <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">MongoDB</span>
+              <span class="skill-pct">83%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="83"></div></div>
+          </div> -->
+          <!-- <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">PostgreSQL</span>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="78"></div></div>
+          </div> -->
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">MySQL</span>
+              <span class="skill-pct">76%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="76"></div></div>
+          </div>
+          <!-- <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Redis</span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="65"></div></div>
+          </div> -->
+        </div>
+
+        <!-- DevOps -->
+        <div class="skill-category">
+          <h3 class="skill-cat-title">🔧 DevOps & Tools</h3>
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Git / GitHub</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="92"></div></div>
+          </div>
+          <!-- <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Docker</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Linux / CLI</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">AWS / Cloud</span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="65"></div></div>
+          </div> -->
+        </div>
+      </div>
+
+      <!-- Tool badges -->
+      <!-- <div class="tools-section reveal reveal-delay-2">
+        <p class="tools-title">⚔ Full Weapons Arsenal</p>
+        <div class="tools-wrap">
+          <span class="tool-badge">React</span>
+          <span class="tool-badge">Next.js</span>
+          <span class="tool-badge">Node.js</span>
+          <span class="tool-badge">Express</span>
+          <span class="tool-badge">TypeScript</span>
+          <span class="tool-badge">MongoDB</span>
+          <span class="tool-badge">PostgreSQL</span>
+          <span class="tool-badge">Redis</span>
+          <span class="tool-badge">Docker</span>
+          <span class="tool-badge">Git</span>
+          <span class="tool-badge">AWS</span>
+          <span class="tool-badge">Tailwind</span>
+          <span class="tool-badge">Figma</span>
+          <span class="tool-badge">GraphQL</span>
+          <span class="tool-badge">Python</span>
+          <span class="tool-badge">Linux</span>
+          <span class="tool-badge">Postman</span>
+          <span class="tool-badge">Vercel</span>
+        </div>
+      </div> -->
+    </div>
+  </section>
+
+  <!-- ════════════════ EXPERIENCE ════════════════ -->
+  <section id="experience">
+    <div class="exp-inner">
+      <div class="reveal">
+        <p class="sec-label">Battle History</p>
+        <h2 class="sec-title">My <em>Experience</em></h2>
+        <div class="sec-divider"></div>
+      </div>
+
+      <div class="exp-timeline">
+
+  <div class="exp-item reveal">
+    <div class="exp-dot"></div>
+    <p class="exp-period">2026 — Present</p>
+    <div class="exp-card">
+      <p class="exp-company">⚔ Survey Corps HQ · Tech Division</p>
+      <h3 class="exp-title">Full Stack Developer (Trainee)</h3>
+      <p class="exp-desc">
+        Currently learning and building full stack web applications using
+        modern technologies. Developing REST APIs, working with databases,
+        and creating responsive frontend interfaces. Building practice
+        projects to understand real-world workflows, version control,
+        deployment, and clean code architecture.
+      </p>
+      <div class="exp-tags">
+        <span class="exp-tag">React</span>
+        <span class="exp-tag">Node.js</span>
+        <span class="exp-tag">MongoDB</span>
+        <span class="exp-tag">HTML/CSS</span>
+        <span class="exp-tag">Git</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-item reveal reveal-delay-1">
+    <div class="exp-dot"></div>
+    <p class="exp-period">2023 — 2025</p>
+    <div class="exp-card">
+      <p class="exp-company">🛡 Shivam Info-Tech</p>
+      <h3 class="exp-title">Data Entry & Data Analysis</h3>
+      <p class="exp-desc">
+        Managed and processed structured datasets with high accuracy.
+        Performed data verification, organization, and reporting tasks.
+        Developed strong attention to detail and analytical thinking skills.
+      </p>
+      <div class="exp-tags">
+        <span class="exp-tag">MS Excel</span>
+        <span class="exp-tag">Data Analysis</span>
+        <span class="exp-tag">Reporting</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-item reveal reveal-delay-2">
+    <div class="exp-dot"></div>
+    <p class="exp-period">2025</p>
+    <div class="exp-card">
+      <p class="exp-company">M Designer Shop</p>
+      <h3 class="exp-title">Accountant</h3>
+      <p class="exp-desc">
+        Handled financial records, billing processes, and inventory tracking.
+        Maintained accurate bookkeeping and daily transaction records.
+      </p>
+      <div class="exp-tags">
+        <span class="exp-tag">Accounting</span>
+        <span class="exp-tag">Bookkeeping</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+    </div>
+  </section>
+
+  <!-- ════════════════ PROJECTS ════════════════ -->
+  <section id="projects">
+    <div class="proj-inner">
+      <div class="reveal">
+        <p class="sec-label">Missions Completed</p>
+        <h2 class="sec-title">Featured <em>Projects</em></h2>
+        <div class="sec-divider"></div>
+      </div>
+
+      <div class="proj-grid reveal reveal-delay-1">
+
+        <!-- Featured -->
+        <div class="proj-card proj-featured">
+          <div class="proj-number">01</div>
+          <p class="proj-type">⭐ Featured Project</p>
+          <h3 class="proj-name">Prince Foam & Furnishing </h3>
+          <p class="proj-desc">
+            A full-featured e-commerce solution with product management, cart system, Stripe payment integration, JWT authentication, admin dashboard, and real-time order tracking. Built to handle thousands of concurrent users with optimized queries and caching via Redis. The project demonstrated the full scope of full-stack architecture — from database schema design to deployment pipelines on AWS.
+          </p>
+          <div class="proj-stack">
+            <span class="proj-tech">HTML</span>
+            <span class="proj-tech">CSS</span>
+            <span class="proj-tech">JavaScript</span>
+            <span class="proj-tech">PHP</span>
+            <span class="proj-tech">MySQL</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="proj-link">Live Demo</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="proj-card">
+          <div class="proj-number">02</div>
+          <p class="proj-type">Web App</p>
+          <h3 class="proj-name">My Study Pal</h3>
+          <p class="proj-desc">
+            Full-stack messaging platform with real-time capabilities using Socket.io. Features include rooms, direct messages, file sharing, read receipts, and user presence indicators.
+          </p>
+          <div class="proj-stack">
+            <span class="proj-tech">HTML</span>
+            <span class="proj-tech">CSS</span>
+            <span class="proj-tech">JavaScript</span>
+            <span class="proj-tech">PHP</span>
+            <span class="proj-tech">MySQL</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="proj-link">Live Demo</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="proj-card">
+          <div class="proj-number">03</div>
+          <p class="proj-type">Dashboard</p>
+          <h3 class="proj-name">Student Performance Predictor</h3>
+          <p class="proj-desc">
+            Data visualization dashboard with interactive charts, real-time metrics, CSV export, and role-based access control. Built for a SaaS product with multi-tenant architecture.
+          </p>
+          <div class="proj-stack">
+            <span class="proj-tech">ML</span>
+            <span class="proj-tech">Python</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="proj-link">Live Demo</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="proj-card">
+          <div class="proj-number">04</div>
+          <p class="proj-type">API</p>
+          <h3 class="proj-name">Library Management System</h3>
+          <p class="proj-desc">
+            Production-ready Node.js REST API boilerplate with JWT auth, rate limiting, logging, error handling, validation, Docker config, and CI/CD via GitHub Actions.
+          </p>
+          <div class="proj-stack">
+            <span class="proj-tech">SQL</span>
+            <span class="proj-tech">Python</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="proj-link">Documentation</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <!-- <div class="proj-card">
+          <div class="proj-number">05</div>
+          <p class="proj-type">Mobile Web</p>
+          <h3 class="proj-name">Task Management App</h3>
+          <p class="proj-desc">
+            Kanban-style task manager with drag-and-drop, priority labels, deadline tracking, team collaboration features, and offline support via service workers.
+          </p>
+          <div class="proj-stack">
+            <span class="proj-tech">React</span>
+            <span class="proj-tech">Zustand</span>
+            <span class="proj-tech">Tailwind</span>
+            <span class="proj-tech">Firebase</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="proj-link">Live Demo</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div> -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ CONTACT ════════════════ -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="contact-text reveal">
+        <p class="sec-label">Reach Out</p>
+        <h2 class="sec-title">Let's Build<br>Something <em>Epic</em></h2>
+        <div class="sec-divider"></div>
+        <p>
+          Whether you have a project in mind, a mission that needs a reliable full-stack soldier, or just want to talk tech and anime — my blades are sharpened and I'm ready to charge beyond the walls with you.
+        </p>
+
+        <div class="contact-channels">
+          <a href="mailto:vrijeshsosa@email.com" class="channel" target="_blank">
+            <div class="channel-icon">@</div>
+            <div class="channel-info">
+              <span class="channel-label">Email</span>
+              <span class="channel-value">vrijeshsosa@email.com</span>
+            </div>
+          </a>
+          <a href="https://github.com/vrijeshsosa" target="_blank" class="channel">
+            <div class="channel-icon">GH</div>
+            <div class="channel-info">
+              <span class="channel-label">GitHub</span>
+              <span class="channel-value">github.com/vrijeshsosa</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" class="channel">
+            <div class="channel-icon">in</div>
+            <div class="channel-info">
+              <span class="channel-label">LinkedIn</span>
+              <span class="channel-value">linkedin.com/in/vrijeshsosa</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="reveal reveal-delay-2">
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-group">
+            <label class="form-label">Your Name</label>
+            <input type="text" class="form-input" placeholder="Eren Yeager"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Your Email</label>
+            <input type="email" class="form-input" placeholder="eren@surveyco.com"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-input" placeholder="Project mission briefing..."/>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message</label>
+            <textarea class="form-textarea" placeholder="Describe your mission..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Mission Brief →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ FOOTER ════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-name">Vrijesh Sosa</span>
+      <p class="footer-quote">"Dedicate your heart." — Survey Corps</p>
+      <span class="footer-copy">© 2026 · All Rights Reserved</span>
+    </div>
+  </footer>
+  
+  <script src="./script.js"></script>
+</body>
+</html>
